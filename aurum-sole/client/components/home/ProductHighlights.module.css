@@ -1,0 +1,147 @@
+.highlightsSection {
+  background-color: var(--color-charcoal-dark);
+  color: var(--color-cream);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--space-3xl);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: var(--space-lg);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  letter-spacing: 0.05em;
+}
+
+.viewAll {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: var(--color-gold);
+  transition: opacity var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.viewAll:hover {
+  opacity: 0.8;
+}
+
+.arrow {
+  transition: transform var(--transition-base);
+}
+
+.viewAll:hover .arrow {
+  transform: translateX(4px);
+}
+
+.carouselContainer {
+  width: 100%;
+}
+
+.track {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+@media (min-width: 768px) {
+  .track {
+    flex-direction: row;
+    gap: var(--space-xl);
+  }
+}
+
+.item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  group: hover;
+}
+
+.imageCard {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/5;
+  background-color: var(--color-charcoal);
+  border-radius: 2px;
+  overflow: hidden;
+  display: block;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.imageCard:hover .image {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(26, 26, 26, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.imageCard:hover .overlay {
+  opacity: 1;
+}
+
+.quickViewText {
+  color: var(--color-cream);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  padding: 12px 24px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  transform: translateY(10px);
+  transition: transform var(--transition-base);
+}
+
+.imageCard:hover .quickViewText {
+  transform: translateY(0);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-xs);
+}
+
+.productName {
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  transition: color var(--transition-fast);
+}
+
+.productName:hover {
+  color: var(--color-gold);
+}
+
+.productPrice {
+  font-size: 14px;
+  color: var(--color-gold);
+  font-weight: 500;
+}

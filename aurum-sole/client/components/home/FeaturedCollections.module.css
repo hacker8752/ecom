@@ -1,0 +1,137 @@
+.collectionsSection {
+  background-color: var(--color-charcoal);
+  position: relative;
+  z-index: 2;
+}
+
+.sectionTitle {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--color-gold);
+  text-align: center;
+  margin-bottom: var(--space-4xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-lg);
+}
+
+.titleLine {
+  display: block;
+  width: 40px;
+  height: 1px;
+  background-color: var(--color-gold);
+  opacity: 0.5;
+}
+
+@media (min-width: 768px) {
+  .titleLine {
+    width: 80px;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  position: relative;
+  height: 450px;
+  border-radius: 4px;
+  overflow: hidden;
+  display: block;
+  group: hover;
+}
+
+@media (min-width: 1024px) {
+  .card {
+    height: 600px;
+  }
+}
+
+.imageWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: transform var(--transition-slow);
+}
+
+.card:hover .imageWrapper {
+  transform: scale(1.05);
+}
+
+.image {
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(26, 26, 26, 0.9) 0%, rgba(26, 26, 26, 0.2) 50%, rgba(26, 26, 26, 0) 100%);
+  transition: opacity var(--transition-base);
+}
+
+.card:hover .overlay {
+  opacity: 0.8;
+  background: linear-gradient(to top, rgba(197, 164, 85, 0.3) 0%, rgba(26, 26, 26, 0.4) 50%, rgba(26, 26, 26, 0) 100%);
+}
+
+.cardContent {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  transform: translateY(20px);
+  transition: transform var(--transition-base);
+}
+
+.card:hover .cardContent {
+  transform: translateY(0);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--color-cream);
+  transition: color var(--transition-base);
+}
+
+.card:hover .cardTitle {
+  color: var(--color-gold);
+}
+
+.exploreLink {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: var(--color-cream);
+  opacity: 0;
+  transition: opacity var(--transition-base), transform var(--transition-base);
+  transform: translateX(-10px);
+}
+
+.card:hover .exploreLink {
+  opacity: 1;
+  transform: translateX(0);
+}

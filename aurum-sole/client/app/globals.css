@@ -1,0 +1,107 @@
+/* globals.css */
+
+:root {
+  /* Colors */
+  --color-gold-light: #D4AF37;
+  --color-gold: #C5A455;
+  --color-gold-dark: #A68A45;
+  
+  --color-olive-light: #6B7F5E;
+  --color-olive: #5C6B4F;
+  --color-olive-dark: #47543C;
+  
+  --color-charcoal-light: #2D2D2D;
+  --color-charcoal: #1A1A1A;
+  --color-charcoal-dark: #111111;
+  
+  --color-cream: #F5F0E8;
+  --color-cream-light: #FAF7F2;
+  --color-beige: #E8DFD0;
+  
+  --color-black: #000000;
+  --color-white: #FFFFFF;
+
+  /* Spacing Grid (8px base) */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+  --space-5xl: 128px;
+  
+  /* Typography */
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease-out;
+  --transition-base: 0.3s ease-out;
+  --transition-slow: 0.5s ease-out;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(3rem, 5vw, 4.5rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Utilities */
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.section-padding {
+  padding: var(--space-4xl) 0;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: var(--space-5xl) 0;
+  }
+}

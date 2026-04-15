@@ -1,0 +1,127 @@
+.authBox {
+  background-color: var(--color-charcoal-dark);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: var(--space-3xl);
+  border-radius: 4px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 36px);
+  margin-bottom: var(--space-sm);
+  color: var(--color-gold);
+}
+
+.subtitle {
+  font-size: 14px;
+  color: rgba(245, 240, 232, 0.6);
+  line-height: 1.6;
+}
+
+.error {
+  background-color: rgba(255, 107, 107, 0.1);
+  color: #ff6b6b;
+  padding: var(--space-md);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: var(--space-lg);
+  border-radius: 2px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.labelRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--color-cream);
+  text-transform: uppercase;
+}
+
+.forgotLink {
+  font-size: 11px;
+  color: var(--color-gold);
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+  transition: opacity var(--transition-fast);
+}
+
+.forgotLink:hover {
+  opacity: 1;
+}
+
+.input {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--color-cream);
+  padding: 14px var(--space-md);
+  font-family: var(--font-body);
+  font-size: 16px;
+  transition: border-color var(--transition-fast);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-gold);
+}
+
+.submitBtn {
+  background-color: var(--color-gold);
+  color: var(--color-charcoal-dark);
+  padding: 16px;
+  margin-top: var(--space-md);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  transition: all var(--transition-base);
+}
+
+.submitBtn:hover:not(:disabled) {
+  background-color: var(--color-cream);
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.footer {
+  margin-top: var(--space-2xl);
+  text-align: center;
+  font-size: 13px;
+  color: rgba(245, 240, 232, 0.6);
+}
+
+.footerLink {
+  color: var(--color-gold);
+  font-weight: 600;
+  transition: opacity var(--transition-fast);
+}
+
+.footerLink:hover {
+  opacity: 0.8;
+}

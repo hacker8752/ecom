@@ -1,0 +1,186 @@
+.collectionsPage {
+  padding-bottom: var(--space-5xl);
+}
+
+.hero {
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-charcoal-dark);
+  position: relative;
+  overflow: hidden;
+  margin-bottom: var(--space-3xl);
+}
+
+.heroContent {
+  text-align: center;
+  z-index: 1;
+}
+
+.heroTitle {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  color: var(--color-gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.heroSubtitle {
+  font-size: 14px;
+  color: var(--color-cream);
+  opacity: 0.7;
+  letter-spacing: 0.2em;
+  margin-top: var(--space-md);
+}
+
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+@media (min-width: 1024px) {
+  .mainContent {
+    flex-direction: row;
+  }
+}
+
+/* Sidebar / Filters */
+.sidebar {
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .sidebar {
+    width: 250px;
+    flex-shrink: 0;
+  }
+}
+
+.filterGroup {
+  margin-bottom: var(--space-2xl);
+}
+
+.filterTitle {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-md);
+  color: var(--color-cream);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: var(--space-xs);
+}
+
+.filterList {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+@media (min-width: 1024px) {
+  .filterList {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+.filterItem {
+  margin-bottom: var(--space-xs);
+}
+
+.filterBtn {
+  font-size: 14px;
+  color: rgba(245, 240, 232, 0.6);
+  transition: all var(--transition-fast);
+  padding: 4px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (min-width: 1024px) {
+  .filterBtn {
+    padding: var(--space-xs) 0;
+    border: none;
+    display: block;
+    width: 100%;
+    text-align: left;
+  }
+}
+
+.filterBtn:hover, .activeFilter {
+  color: var(--color-gold);
+}
+
+/* Product Grid */
+.productGrid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-xl);
+}
+
+.productCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.imageWrapper {
+  position: relative;
+  aspect-ratio: 4/5;
+  background-color: var(--color-charcoal-light);
+  overflow: hidden;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.productCard:hover .image {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(17, 17, 17, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.productCard:hover .overlay {
+  opacity: 1;
+}
+
+.viewText {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-cream);
+  letter-spacing: 0.1em;
+  border: 1px solid var(--color-cream);
+  padding: var(--space-sm) var(--space-lg);
+}
+
+.productInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.productName {
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--color-cream);
+}
+
+.productPrice {
+  font-size: 16px;
+  color: var(--color-gold);
+  font-weight: 500;
+}
